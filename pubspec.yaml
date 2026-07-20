@@ -9,41 +9,21 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-
-  # AI & Chat
-  google_generative_ai: ^0.4.6
-  http: ^1.2.1
-
-  # Voice
-  flutter_tts: ^4.0.2
-  speech_to_text: ^6.6.0
-
-  # Overlay & Background
   flutter_overlay_window: ^0.5.0
   flutter_background_service: ^5.0.5
   flutter_background_service_android: ^6.2.2
-
-  # Notifications
+  flutter_tts: ^4.0.2
   flutter_local_notifications: ^17.2.1
-
-  # App launching & intents
+  permission_handler: ^11.3.1
+  speech_to_text: ^6.6.0
   android_intent_plus: ^4.0.2
   url_launcher: ^6.2.5
-  device_apps: ^2.2.0
-
-  # Permissions
-  permission_handler: ^11.3.1
-
-  # State & Storage
   provider: ^6.1.2
   hive_flutter: ^1.1.0
   hive: ^2.2.3
-  shared_preferences: ^2.3.2
-
-  # Utilities
   logger: ^2.4.0
+  shared_preferences: ^2.3.2
   cupertino_icons: ^1.0.8
-  intl: ^0.19.0
 
 dev_dependencies:
   flutter_test:
@@ -52,7 +32,3 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-  assets:
-    - assets/images/
-    - assets/icons/
-    - assets/animations/
